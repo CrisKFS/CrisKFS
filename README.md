@@ -1,16 +1,22 @@
-## Hi there 👋
+👋 Hi, I'm iTzCristo
 
-<!--
-**CrisKFS/CrisKFS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 Role  
+• Community Manager & Support at KinglyFenix Studios  
+• JavaScript Intern  
+• Web Designer (learning)
 
-Here are some ideas to get you started:
+🛠️ Skills  
+• JavaScript (learning)  
+• HTML / CSS  
+• Community management  
+• User support
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📌 Currently  
+• Learning web development  
+• Helping with community & support at KinglyFenix Studios  
+• Improving my technical skills every day
+
+🔗 Links  
+• GitHub: https://github.com/CrisKFS  
+• Discord: icristorey  
+• Spigot: https://www.spigotmc.org/members/icristor.2260689/
